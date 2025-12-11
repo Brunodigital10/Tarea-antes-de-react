@@ -1,0 +1,21 @@
+:root {
+    --color-principal: lightblue;
+    --color-secundario: darkblue;
+    --fuente-base: Arial, sans-serif}
+body {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    font-family: var(--fuente-base)}
+nav a:hover {color: green}
+img {
+    max-width: 300px;
+    border-radius: 10px}
+
+form {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid var(--color-secundario);
+    border-radius: 8px}
+
+.titulo {
+    color: var(--color-secundario)}
